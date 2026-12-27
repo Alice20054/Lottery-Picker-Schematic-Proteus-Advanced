@@ -30,6 +30,4 @@ BCD-to-7-Segment Decoders (74LS47 ×6): Converts BCD outputs into active-low sig
 5. Press and release the DRAW button to generate and latch random lottery numbers across the 7-segment displays.
 
 👤 Author
-Kenneth T. Parungao
-Southern Leyte State University
-GitHub: @Alice20054
+Kenneth T. Parungao | GitHub: @Alice20054
